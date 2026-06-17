@@ -88,6 +88,38 @@ const LandingPage = () => {
           </div>
         </div>
       </div>
+
+      {/* Footer */}
+      <footer className="bg-black bg-opacity-50 border-t border-blue-800">
+        <div className="container mx-auto px-4 py-8">
+          <div className="grid md:grid-cols-3 gap-8 mb-6">
+            <div>
+              <h3 className="text-lg font-semibold mb-3">About</h3>
+              <p className="text-blue-200 text-sm">
+                Revolutionizing satellite service procurement for businesses and researchers worldwide.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-lg font-semibold mb-3">Contact</h3>
+              <p className="text-blue-200 text-sm">
+                Email: info@satelliteservices.com<br />
+                Support: support@satelliteservices.com
+              </p>
+            </div>
+            <div>
+              <h3 className="text-lg font-semibold mb-3">Follow Us</h3>
+              <div className="flex gap-4">
+                <a href="#" className="text-blue-400 hover:text-blue-300">Twitter</a>
+                <a href="#" className="text-blue-400 hover:text-blue-300">LinkedIn</a>
+                <a href="#" className="text-blue-400 hover:text-blue-300">GitHub</a>
+              </div>
+            </div>
+          </div>
+          <div className="text-center text-blue-300 text-sm border-t border-blue-800 pt-6">
+            © 2024 Satellite Services Marketplace. All rights reserved.
+          </div>
+        </div>
+      </footer>
     </div>
   );
 };
